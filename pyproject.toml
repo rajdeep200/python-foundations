@@ -1,0 +1,25 @@
+[project]
+name = "py-foundations"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Rajdeep Ghosh",email = "grajdeep2000@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+]
+
+[tool.poetry]
+packages = [{include = "py_foundations", from = "src"}]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[dependency-groups]
+dev = [
+    "pytest (>=9.1.1,<10.0.0)",
+    "mypy (>=2.3.0,<3.0.0)",
+    "ruff (>=0.16.0,<0.17.0)"
+]
